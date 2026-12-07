@@ -15,7 +15,9 @@ describe('site identity (src/site.ts)', () => {
   it('is what the home page is titled and headed with', async () => {
     const container = await AstroContainer.create();
     const html = await container.renderToString(Home);
-    expect(html).toContain(`<title>Welcome to ${escaped(SITE_NAME)}.</title>`);
-    expect(html).toMatch(new RegExp(`<h1[^>]*>Welcome to <span[^>]*>${escaped(SITE_NAME).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}</span></h1>`));
+    expect(html).toContain('<title>Seven Wonders Quiz</title>');
+    expect(html).toContain('>Seven Wonders Quiz</h1>');
+    expect(html).toContain('Can you name the Seven Ancient Wonders of the World?');
+    expect(html).toContain('henrikcsc.com');
   });
 });
