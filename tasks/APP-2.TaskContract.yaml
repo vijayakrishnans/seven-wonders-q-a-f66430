@@ -1,0 +1,14 @@
+apiVersion: sourceplane.io/v1
+kind: TaskContract
+metadata:
+  name: APP-2
+  title: "Seven Wonders Q&A page"
+  epic: seven-wonders-q-a
+  milestone: 2
+  description: "A single page that lists the Seven Wonders of the World with a question and answer for each, styled cleanly."
+order:
+  after: ["APP-1"]
+doneWhen:
+  - "The page shows all seven wonders (Great Pyramid, Hanging Gardens, Statue of Zeus, Temple of Artemis, Mausoleum at Halicarnassus, Colossus of Rhodes, Lighthouse of Alexandria)"
+  - "Each wonder has a question (e.g. 'Where was it built?') and its answer visible on the page"
+  - "The page is responsive and looks good on mobile and desktop"

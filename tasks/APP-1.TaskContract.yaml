@@ -1,0 +1,14 @@
+apiVersion: sourceplane.io/v1
+kind: TaskContract
+metadata:
+  name: APP-1
+  title: "The plan, written down"
+  epic: seven-wonders-q-a
+  milestone: 1
+  description: "Write the approved plan as design documents and task contracts for the Seven Wonders Q&A site."
+order:
+  after: []
+doneWhen:
+  - "specs/epics/seven-wonders-q-a/ has README.md, design.md, implementation-plan.md, risks-and-open-questions.md and IMPLEMENTATION-STATUS.md"
+  - "tasks/ has a TaskContract.yaml for APP-1, APP-2, matching the contract attached to each task"
+  - "Each of the five spec docs is attached to the plan with orun spec push"
